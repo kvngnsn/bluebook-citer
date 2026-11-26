@@ -1,0 +1,30 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "absolute_url": "/opinion/185418/united-states-v-microsoft-corp/",
+      "caseName": "United States v. Microsoft Corp.",
+      "citation": [
+        "253 F.3d 34",
+        "346 U.S. App. D.C. 330",
+        "2001 U.S. App. LEXIS 14324",
+        "2001 WL 721343"
+      ],
+      "citeCount": 511,
+      "cluster_id": 185418,
+      "court": "Court of Appeals for the D.C. Circuit",
+      "court_citation_string": "D.C. Cir.",
+      "court_id": "cadc",
+      "dateFiled": "2001-06-28",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 185418,
+          "type": "combined-opinion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 185418,
+  "absolute_url": "/opinion/185418/united-states-v-microsoft-corp/",
+  "docket_id": 69418670,
+  "docket": "https://www.courtlistener.com/api/rest/v4/dockets/69418670/",
+  "sub_opinions": [
+    "https://www.courtlistener.com/api/rest/v4/opinions/185418/"
+  ],
+  "citations": [
+    {
+      "volume": "253",
+      "reporter": "F.3d",
+      "page": "34",
+      "type": 1
+    },
+    {
+      "volume": "346",
+      "reporter": "U.S. App. D.C.",
+      "page": "330",
+      "type": 2
+    },
+    {
+      "volume": "2001",
+      "reporter": "U.S. App. LEXIS",
+      "page": "14324",
+      "type": 6
+    },
+    {
+      "volume": "2001",
+      "reporter": "WL",
+      "page": "721343",
+      "type": 7
+    }
+  ],
+  "date_filed": "2001-06-28",
+  "case_name_short": "",
+  "case_name": "United States v. Microsoft Corp.",
+  "case_name_full": "UNITED STATES of America, Appellee, v. MICROSOFT CORPORATION, Appellant",
+  "citation_count": 511,
+  "precedential_status": "Published"
+}

@@ -1,0 +1,67 @@
+{
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "absolute_url": "/opinion/9986254/loper-bright-enterprises-v-raimondo/",
+      "caseName": "Loper Bright Enterprises v. Raimondo",
+      "citation": [
+        "603 U.S. 369"
+      ],
+      "citeCount": 474,
+      "cluster_id": 9986254,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2024-06-28",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 10452863,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/10600041/loper-bright-enterprises-v-raimondo/",
+      "caseName": "Loper Bright Enterprises v. Raimondo",
+      "citation": [
+        "603 U.S. 369"
+      ],
+      "citeCount": 458,
+      "cluster_id": 10600041,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2024-06-28",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 11066629,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/7856351/loper-bright-enterprises-inc-v-gina-raimondo/",
+      "caseName": "Loper Bright Enterprises, Inc v. Gina Raimondo",
+      "citation": [
+        "45 F.4th 359"
+      ],
+      "citeCount": 13,
+      "cluster_id": 7856351,
+      "court": "Court of Appeals for the D.C. Circuit",
+      "court_citation_string": "D.C. Cir.",
+      "court_id": "cadc",
+      "dateFiled": "2022-08-12",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 7800217,
+          "type": "combined-opinion"
+        }
+      ]
+    }
+  ]
+}

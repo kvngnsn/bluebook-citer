@@ -1,0 +1,103 @@
+{
+  "count": 4,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "absolute_url": "/opinion/105221/brown-v-board-of-education/",
+      "caseName": "Brown v. Board of Education",
+      "citation": [
+        "347 U.S. 483",
+        "74 S. Ct. 686",
+        "1954 U.S. LEXIS 2094",
+        "38 A.L.R. 2d 1180",
+        "53 Ohio Op. 326",
+        "98 L. Ed. 873"
+      ],
+      "citeCount": 3837,
+      "cluster_id": 105221,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "1954-05-17",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 105221,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/105312/brown-v-board-of-education/",
+      "caseName": "Brown v. Board of Education",
+      "citation": [
+        "99 L. Ed. 2d 1083",
+        "75 S. Ct. 753",
+        "349 U.S. 294",
+        "1955 U.S. LEXIS 734",
+        "71 Ohio Law. Abs. 584",
+        "99 L. Ed. 1083",
+        "57 Ohio Op. 253"
+      ],
+      "citeCount": 1426,
+      "cluster_id": 105312,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "1955-05-31",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 105312,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/8936322/brown-v-board-of-education/",
+      "caseName": "Brown v. Board of Education",
+      "citation": [
+        "348 U.S. 886",
+        "75 S. Ct. 210"
+      ],
+      "citeCount": 34,
+      "cluster_id": 8936322,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "1954-11-22",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8926625,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/9120000/board-of-education-v-brown/",
+      "caseName": "Board of Education v. Brown",
+      "citation": [
+        "503 U.S. 978",
+        "60 U.S.L.W. 3715",
+        "118 L. Ed. 2d 381",
+        "112 S. Ct. 1657",
+        "1992 U.S. LEXIS 2322"
+      ],
+      "citeCount": 16,
+      "cluster_id": 9120000,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "1992-04-20",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 9114541,
+          "type": "lead-opinion"
+        }
+      ]
+    }
+  ]
+}

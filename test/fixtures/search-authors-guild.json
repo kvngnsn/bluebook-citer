@@ -1,0 +1,142 @@
+{
+  "count": 6,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "absolute_url": "/opinion/3124896/authors-guild-v-google-inc/",
+      "caseName": "Authors Guild v. Google, Inc.",
+      "citation": [
+        "804 F.3d 202",
+        "116 U.S.P.Q. 2d (BNA) 1423",
+        "43 Media L. Rep. (BNA) 2981",
+        "2015 U.S. App. LEXIS 17988",
+        "2015 WL 6079426"
+      ],
+      "citeCount": 113,
+      "cluster_id": 3124896,
+      "court": "Court of Appeals for the Second Circuit",
+      "court_citation_string": "2d Cir.",
+      "court_id": "ca2",
+      "dateFiled": "2015-10-16",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 3124896,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/8726429/authors-guild-inc-v-google-inc/",
+      "caseName": "Authors Guild, Inc. v. Google Inc.",
+      "citation": [
+        "954 F. Supp. 2d 282",
+        "108 U.S.P.Q. 2d (BNA) 1674",
+        "41 Media L. Rep. (BNA) 2746",
+        "2013 WL 6017130",
+        "2013 U.S. Dist. LEXIS 162198"
+      ],
+      "citeCount": 6,
+      "cluster_id": 8726429,
+      "court": "District Court, S.D. New York",
+      "court_citation_string": "S.D.N.Y.",
+      "court_id": "nysd",
+      "dateFiled": "2013-11-14",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8709626,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/8781589/authors-guild-v-google-inc/",
+      "caseName": "Authors Guild v. Google, Inc.",
+      "citation": [
+        "282 F.R.D. 384",
+        "2012 WL 1951790"
+      ],
+      "citeCount": 5,
+      "cluster_id": 8781589,
+      "court": "District Court, S.D. New York",
+      "court_citation_string": "S.D.N.Y.",
+      "court_id": "nysd",
+      "dateFiled": "2012-05-31",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8765331,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/984033/authors-guild-inc-v-google-inc/",
+      "caseName": "Authors Guild Inc. v. Google Inc.",
+      "citation": [],
+      "citeCount": 0,
+      "cluster_id": 984033,
+      "court": "Court of Appeals for the Second Circuit",
+      "court_citation_string": "2d Cir.",
+      "court_id": "ca2",
+      "dateFiled": "2013-07-01",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 984033,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/983661/authors-guild-inc-v-google-inc/",
+      "caseName": "Authors Guild, Inc. v. Google Inc.",
+      "citation": [
+        "721 F.3d 132",
+        "107 U.S.P.Q. 2d (BNA) 1361",
+        "41 Media L. Rep. (BNA) 2158",
+        "2013 U.S. App. LEXIS 13389",
+        "2013 WL 3286232"
+      ],
+      "citeCount": 14,
+      "cluster_id": 983661,
+      "court": "Court of Appeals for the Second Circuit",
+      "court_citation_string": "2d Cir.",
+      "court_id": "ca2",
+      "dateFiled": "2013-07-01",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 983661,
+          "type": "combined-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/2476173/authors-guild-v-google-inc/",
+      "caseName": "Authors Guild v. Google Inc.",
+      "citation": [
+        "770 F. Supp. 2d 666",
+        "98 U.S.P.Q. 2d (BNA) 1229",
+        "79 Fed. R. Serv. 3d 114",
+        "2011 U.S. Dist. LEXIS 29126",
+        "2011 WL 986049"
+      ],
+      "citeCount": 12,
+      "cluster_id": 2476173,
+      "court": "District Court, S.D. New York",
+      "court_citation_string": "S.D.N.Y.",
+      "court_id": "nysd",
+      "dateFiled": "2011-03-22",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 2476173,
+          "type": "combined-opinion"
+        }
+      ]
+    }
+  ]
+}

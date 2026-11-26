@@ -1,0 +1,99 @@
+{
+  "count": 4,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "absolute_url": "/opinion/8173907/obergefell-v-hodges/",
+      "caseName": "Obergefell v. Hodges",
+      "citation": [
+        "135 S. Ct. 1732",
+        "191 L. Ed. 2d 698",
+        "83 U.S.L.W. 3785",
+        "2015 U.S. LEXIS 2333"
+      ],
+      "citeCount": 0,
+      "cluster_id": 8173907,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2015-04-03",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8135684,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/8418699/obergefell-v-hodges/",
+      "caseName": "Obergefell v. Hodges",
+      "citation": [
+        "135 S. Ct. 1039",
+        "190 L. Ed. 2d 908",
+        "83 U.S.L.W. 3607",
+        "2015 U.S. LEXIS 618"
+      ],
+      "citeCount": 1,
+      "cluster_id": 8418699,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2015-01-16",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8389045,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/8174675/obergefell-v-hodges/",
+      "caseName": "Obergefell v. Hodges",
+      "citation": [
+        "135 S. Ct. 2071",
+        "191 L. Ed. 2d 953",
+        "83 U.S.L.W. 3835",
+        "2015 U.S. LEXIS 2992"
+      ],
+      "citeCount": 0,
+      "cluster_id": 8174675,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2015-05-04",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 8136452,
+          "type": "lead-opinion"
+        }
+      ]
+    },
+    {
+      "absolute_url": "/opinion/2812209/obergefell-v-hodges/",
+      "caseName": "Obergefell v. Hodges",
+      "citation": [
+        "192 L. Ed. 2d 609",
+        "135 S. Ct. 2584",
+        "2015 U.S. LEXIS 4250",
+        "576 U.S. 644"
+      ],
+      "citeCount": 976,
+      "cluster_id": 2812209,
+      "court": "Supreme Court of the United States",
+      "court_citation_string": "SCOTUS",
+      "court_id": "scotus",
+      "dateFiled": "2015-06-26",
+      "status": "Published",
+      "opinions": [
+        {
+          "id": 2812209,
+          "type": "combined-opinion"
+        }
+      ]
+    }
+  ]
+}

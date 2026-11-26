@@ -1,0 +1,46 @@
+{
+  "id": 3124896,
+  "absolute_url": "/opinion/3124896/authors-guild-v-google-inc/",
+  "docket_id": 2982371,
+  "docket": "https://www.courtlistener.com/api/rest/v4/dockets/2982371/",
+  "sub_opinions": [
+    "https://www.courtlistener.com/api/rest/v4/opinions/3124896/"
+  ],
+  "citations": [
+    {
+      "volume": "804",
+      "reporter": "F.3d",
+      "page": "202",
+      "type": 1
+    },
+    {
+      "volume": "116",
+      "reporter": "U.S.P.Q. 2d (BNA)",
+      "page": "1423",
+      "type": 4
+    },
+    {
+      "volume": "43",
+      "reporter": "Media L. Rep. (BNA)",
+      "page": "2981",
+      "type": 4
+    },
+    {
+      "volume": "2015",
+      "reporter": "U.S. App. LEXIS",
+      "page": "17988",
+      "type": 6
+    },
+    {
+      "volume": "2015",
+      "reporter": "WL",
+      "page": "6079426",
+      "type": 7
+    }
+  ],
+  "date_filed": "2015-10-16",
+  "case_name_short": "",
+  "case_name": "Authors Guild v. Google, Inc.",
+  "citation_count": 113,
+  "precedential_status": "Published"
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluebook Citer Formatter</title>
+<meta name="description" content="Offline demo of the bluebook-citer deterministic formatter: full, short and id. Bluebook forms for federal cases from structured components.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --text: #1d1b18;
+    --muted: #5e5a52;
+    --line: #dcd6ca;
+    --accent: #7a2e1f;
+    --accent-ink: #ffffff;
+    --warn-bg: #fbf3df;
+    --warn-line: #e3c97f;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --text: #ece8e1;
+      --muted: #a8a196;
+      --line: #3a3631;
+      --accent: #e0937f;
+      --accent-ink: #1b1210;
+      --warn-bg: #2c2618;
+      --warn-line: #6b5a2c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --text: #ece8e1;
+    --muted: #a8a196;
+    --line: #3a3631;
+    --accent: #e0937f;
+    --accent-ink: #1b1210;
+    --warn-bg: #2c2618;
+    --warn-line: #6b5a2c;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; overflow-x: hidden; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.5 var(--sans); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font: 600 1.9rem/1.2 var(--serif); margin: 0 0 6px; }
+  h2 { font: 600 1.15rem/1.3 var(--serif); margin: 0 0 12px; }
+  p { margin: 0 0 12px; }
+  .lede { color: var(--muted); max-width: 70ch; }
+  .grid { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 20px; }
+  @media (min-width: 840px) { .grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; }
+  label { display: block; font-weight: 600; font-size: .9rem; margin: 12px 0 4px; }
+  .hint { font-weight: 400; color: var(--muted); }
+  input[type=text], input[type=number], select, textarea {
+    width: 100%; max-width: 100%; font: inherit; color: var(--text); background: var(--bg);
+    border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px;
+  }
+  textarea { font-family: var(--mono); font-size: .9rem; min-height: 84px; resize: vertical; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; min-width: 0; }
+  legend { font-weight: 600; font-size: .9rem; padding: 0; margin-bottom: 4px; }
+  .radios { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .radios label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; margin: 0; }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; }
+  button {
+    font: inherit; font-size: .88rem; cursor: pointer; border-radius: 999px; padding: 6px 12px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text);
+  }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .variant { border-top: 1px solid var(--line); padding: 12px 0; }
+  .variant:first-of-type { border-top: 0; padding-top: 0; }
+  .kind { font: 600 .75rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .cite { font: 1.05rem/1.45 var(--serif); margin: 6px 0; overflow-wrap: anywhere; }
+  .when { color: var(--muted); font-size: .88rem; margin: 0; }
+  .row { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+  .copy { padding: 2px 10px; font-size: .78rem; }
+  .notes { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px; padding: 10px 14px; margin-top: 12px; }
+  .notes ul { margin: 6px 0 0; padding-left: 18px; }
+  .notes li { margin: 4px 0; font-size: .88rem; overflow-wrap: anywhere; }
+  .meta { font-family: var(--mono); font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; margin-top: 10px; }
+  footer { margin-top: 28px; color: var(--muted); font-size: .85rem; max-width: 75ch; }
+  code { font-family: var(--mono); font-size: .9em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bluebook Citer</h1>
+  <p class="lede">Formatter demo. Type a federal case's components (or load a fictional example) and get the full citation, short form and <em>id.</em> with usage notes. This page runs offline and never contacts CourtListener. The real tool (<code>bin/cite.mjs</code>) fetches every component from CourtListener instead of taking it from you.</p>
+
+  <div class="grid">
+    <form class="card" id="form" autocomplete="off">
+      <h2>Components</h2>
+      <div>
+        <span class="hint">Fictional examples (volume 999 does not exist):</span>
+        <div class="examples" id="examples"></div>
+      </div>
+
+      <label for="caseName">Case name</label>
+      <input type="text" id="caseName" placeholder="Doe v. Roe">
+
+      <label for="caseNameShort">Short name <span class="hint">(optional; default is the first party)</span></label>
+      <input type="text" id="caseNameShort" placeholder="Doe">
+
+      <label for="cites">Reporter citations <span class="hint">(one per line; all parallel cites)</span></label>
+      <textarea id="cites" placeholder="999 U.S. 101&#10;999 S. Ct. 202"></textarea>
+
+      <label for="court">Court</label>
+      <select id="court"></select>
+
+      <div id="otherCourtBox" hidden>
+        <label for="otherCourt">Court abbreviation <span class="hint">(court not in the built-in table)</span></label>
+        <input type="text" id="otherCourt" placeholder="D. Guam">
+      </div>
+
+      <label for="year">Decision year</label>
+      <input type="number" id="year" min="1700" max="2100" placeholder="2024">
+
+      <label for="pin">Pin cite <span class="hint">(page or range you are citing)</span></label>
+      <input type="text" id="pin" placeholder="105">
+
+      <fieldset>
+        <legend>Document type</legend>
+        <div class="radios">
+          <label><input type="radio" name="doc" value="practitioner"> Practitioner (brief, memo)</label>
+          <label><input type="radio" name="doc" value="academic"> Academic (law review)</label>
+          <label><input type="radio" name="doc" value="unknown" checked> Not set</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Placement</legend>
+        <div class="radios">
+          <label><input type="radio" name="placement" value="clause"> Citation clause</label>
+          <label><input type="radio" name="placement" value="textual"> Textual sentence</label>
+          <label><input type="radio" name="placement" value="unknown" checked> Not set</label>
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="card" aria-live="polite">
+      <h2>Citations</h2>
+      <div id="out"></div>
+    </section>
+  </div>
+
+  <footer>
+    <p>Federal cases only. Rules data as of the AttorneyOS snapshot, Nov 2026 (rules <span id="ver"></span>). The abbreviation and court tables are partial: check every citation against the current Bluebook.</p>
+    <p>Not legal advice. Outputs are drafts for attorney review; verify against official sources before filing.</p>
+  </footer>
+</div>
+<script src="formatter.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

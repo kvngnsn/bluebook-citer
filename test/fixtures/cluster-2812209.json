@@ -1,0 +1,40 @@
+{
+  "id": 2812209,
+  "absolute_url": "/opinion/2812209/obergefell-v-hodges/",
+  "docket_id": 2668808,
+  "docket": "https://www.courtlistener.com/api/rest/v4/dockets/2668808/",
+  "sub_opinions": [
+    "https://www.courtlistener.com/api/rest/v4/opinions/2812209/"
+  ],
+  "citations": [
+    {
+      "volume": "135",
+      "reporter": "S. Ct.",
+      "page": "2584",
+      "type": 1
+    },
+    {
+      "volume": "192",
+      "reporter": "L. Ed. 2d",
+      "page": "609",
+      "type": 1
+    },
+    {
+      "volume": "2015",
+      "reporter": "U.S. LEXIS",
+      "page": "4250",
+      "type": 6
+    },
+    {
+      "volume": "576",
+      "reporter": "U.S.",
+      "page": "644",
+      "type": 1
+    }
+  ],
+  "date_filed": "2015-06-26",
+  "case_name_short": "Obergefell",
+  "case_name": "Obergefell v. Hodges",
+  "citation_count": 976,
+  "precedential_status": "Published"
+}
